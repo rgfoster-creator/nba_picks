@@ -1,0 +1,7 @@
+import pandas as pd
+df = pd.read_csv("nba_draft.csv")
+print(df.columns)
+df = df[df["pick_overall"] == 1]
+print(df.head())
+df.to_csv("nba_number_one_picks.csv", index=False)
+
